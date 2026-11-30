@@ -3,7 +3,7 @@ title: Justyna Janowska
 contact: justyna@migact.net
 image: photo.webp
 position: Spoluzakladatelka MigAct, členka MigAct
-weight: 9
+weight: 8
 build:
   list: never
 ---
