@@ -3,7 +3,7 @@ title: Tereza Šemberová
 contact: tereza@migact.net
 image: photo.webp
 position: Financial manager
-weight: 9
+weight: 11
 build:
   list: always
 ---
