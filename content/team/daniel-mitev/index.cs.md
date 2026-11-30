@@ -3,7 +3,7 @@ title: Daniel Mitev
 contact: hi@danielmevit.com
 image: photo.webp
 position: Designér multimédií, člen MigAct
-weight: 8
+weight: 10
 build:
   list: always
 ---
