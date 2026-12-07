@@ -1,5 +1,5 @@
 ---
-title: 'Civic Bridges: Transnational Training for Community Organizers'
+title: 'Civic Bridges: Transnational Training for Community Organizers (Erasmus+)'
 date: 2026-11-01
 dtstart: 2026-11-01
 dtend: 2027-08-31

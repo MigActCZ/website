@@ -1,5 +1,5 @@
 ---
-title: 'Civic Bridges: Mezinárodní vzdělávácí program pro komunitní organizátory'
+title: 'Civic Bridges: Mezinárodní vzdělávácí program pro komunitní organizátory (Erasmus+)'
 date: 2026-11-01
 dtstart: 2026-11-01
 dtend: 2027-08-31
