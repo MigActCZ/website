@@ -1,5 +1,5 @@
 ---
-title: 'Workshop: Základy grantového fundraisingu: Od nápadu k projektové žádosti'
+title: Workshop – Základy grantového fundraisingu, od nápadu k projektové žádosti
 featured: fundraising.webp
 date: 2026-12-08
 dtstart: 2026-12-18T18:00:00

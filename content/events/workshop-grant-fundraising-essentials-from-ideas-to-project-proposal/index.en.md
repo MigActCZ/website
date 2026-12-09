@@ -1,5 +1,5 @@
 ---
-title: 'Workshop: Grant Fundraising Essentials: From Ideas to Project Proposal'
+title: Workshop – Grant Fundraising Essentials, From Ideas to Project Proposal
 featured: fundraising.webp
 date: 2026-12-08
 dtstart: 2026-12-18T18:00:00
