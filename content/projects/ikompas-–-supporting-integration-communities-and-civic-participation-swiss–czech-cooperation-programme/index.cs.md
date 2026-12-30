@@ -5,6 +5,7 @@ dtstart: 2026-09-01
 dtend: 2028-08-31
 partners:
   - swiss-czech-cooperation-programme
+  - ministry-of-labour-and-social-affairs
   - inbaze
   - dobroženky
   - cehupo
